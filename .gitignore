@@ -1,0 +1,21 @@
+
+# Compiled Java files
+*.class
+
+# Java output folder
+out/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ IDEA settings
+.idea/
+
+# Eclipse settings
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
